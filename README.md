@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Jakub</h1>
 <h3 align="center">A Student from Częstochowa</h3>
 
-- 👨‍💻 My portfolio Page [https://jakubkoza.github.io/portfolio/](https://jakubkoza.github.io/portfolio/)
+<h3>👨‍💻 My Page <a href="https://jakubkoza.github.io/portfolio/](https://jakubkoza.github.io/portfolio/">Porfolio</a></h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
